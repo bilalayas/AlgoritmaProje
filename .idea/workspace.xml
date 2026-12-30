@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="BackendCodeEditorMiscSettings">
+    <option name="/Default/Housekeeping/FeatureSuggestion/FeatureSuggestionManager/DisabledSuggesters/=SwitchToGoToActionSuggester/@EntryIndexedValue" value="true" type="bool" />
+  </component>
+  <component name="CMakeProjectFlavorService">
+    <option name="flavorId" value="CMakePlainProjectFlavor" />
+  </component>
+  <component name="CMakeSettings">
+    <configurations>
+      <configuration PROFILE_NAME="Debug" ENABLED="true" CONFIG_NAME="Debug" />
+    </configurations>
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="e82d59a0-c421-4503-ae71-65fc71c3cf6e" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="ClangdSettings">
+    <option name="formatViaClangd" value="false" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0000000000000688" />
+      <entry key="S5" value="1.0000153837359875" />
+      <entry key="S10" value="1.0101181870625662" />
+      <entry key="S30" value="1.8163906204287428" />
+      <entry key="S60" value="4.7205782578577296" />
+      <entry key="M2" value="15.846268544785021" />
+      <entry key="M5" value="63.5442644900422" />
+      <entry key="M10" value="172.095707654348" />
+      <entry key="M15" value="279.47334085245575" />
+      <entry key="M30" value="498.2998599960116" />
+      <entry key="H1" value="689.2104572241257" />
+      <entry key="H2" value="817.4905264520193" />
+      <entry key="H4" value="892.1724760304742" />
+      <entry key="D1" value="960.5899930601605" />
+      <entry key="W1" value="972.9260516204145" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="7.825416456445289E-248" />
+      <entry key="MS500" value="3.7905435604473433E-50" />
+      <entry key="S2" value="4.4124050499831653E-13" />
+      <entry key="S5" value="1.1425366737637627E-5" />
+      <entry key="S10" value="0.00338014407345156" />
+      <entry key="S30" value="0.15222261727535386" />
+      <entry key="S60" value="0.4848709104199973" />
+      <entry key="M2" value="1.31167799249623" />
+      <entry key="M5" value="3.2969380700858606" />
+      <entry key="M10" value="5.5658010957658135" />
+      <entry key="M15" value="7.213590432677355" />
+      <entry key="M30" value="10.001752911704752" />
+      <entry key="H1" value="12.124592775191678" />
+      <entry key="H2" value="13.451530996504463" />
+      <entry key="H4" value="14.195649172063701" />
+      <entry key="D1" value="14.861534837303692" />
+      <entry key="W1" value="14.980108294007271" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="8.098823689594156E-4" />
+      <entry key="MS500" value="0.240815473505037" />
+      <entry key="S2" value="0.7005209004213466" />
+      <entry key="S5" value="0.867321308821059" />
+      <entry key="S10" value="0.944006443606462" />
+      <entry key="S30" value="1.928596947677182" />
+      <entry key="S60" value="5.166699467507811" />
+      <entry key="M2" value="17.11552361896832" />
+      <entry key="M5" value="66.78625682209524" />
+      <entry key="M10" value="177.6019324330198" />
+      <entry key="M15" value="286.6310857563883" />
+      <entry key="M30" value="508.2602861606157" />
+      <entry key="H1" value="701.3093843578575" />
+      <entry key="H2" value="830.9276778225361" />
+      <entry key="H4" value="906.3605039166378" />
+      <entry key="D1" value="975.4501935269725" />
+      <entry key="W1" value="987.9059676605812" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3NmQtomKKd3KCYEJEQ0DX1eJPVL" />
+  <component name="ProjectStatusUIService">{
+  &quot;uiKindId&quot;: &quot;Widget&quot;
+}</component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "C/C++ File.AlgoritmaProje.c.executor": "Run",
+    "C/C++ File.AlgoritmaProjeOdev.c.executor": "Run",
+    "CidrDebugProfileConversion": "true",
+    "CidrDebugProfileConversion262": "true",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.RadMigrateCodeStyle": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.cidr.known.project.marker": "true",
+    "RunOnceActivity.readMode.enableVisualFormatting": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "cf.first.check.clang-format": "false",
+    "cidr.known.project.marker": "true",
+    "last_opened_file_path": "/home/debian/CLionProjects",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
+    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="RunManager" selected="C/C++ File.AlgoritmaProje.c">
+    <configuration name="AlgoritmaProjeOdev.c" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CLionProjects" TARGET_NAME="AlgoritmaProjeOdev.c" CONFIG_NAME="AlgoritmaProjeOdev.c">
+      <option name="sourceFile" value="AlgoritmaProjeOdev.c" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="AlgoritmaProje.c" type="CppFileRunConfiguration" factoryName="CppFileRunConfiguration" temporary="true" REDIRECT_INPUT="false" ELEVATE="false" USE_EXTERNAL_CONSOLE="false" EMULATE_TERMINAL="false" PASS_PARENT_ENVS_2="true" PROJECT_NAME="CLionProjects" TARGET_NAME="AlgoritmaProje.c" CONFIG_NAME="AlgoritmaProje.c">
+      <option name="sourceFile" value="AlgoritmaProje.c" />
+      <method v="2">
+        <option name="com.jetbrains.cidr.cpp.runfile.CppFileBuildBeforeRunTaskProvider$BasicBuildBeforeRunTask" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="C/C++ File.AlgoritmaProje.c" />
+        <item itemvalue="C/C++ File.AlgoritmaProjeOdev.c" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SelectedDebugProfileService">{
+  &quot;profileIdByStamp&quot;: [
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.AlgoritmaProjeOdev.c&quot;
+      },
+      &quot;second&quot;: &quot;8b7580b6-043a-4061-a98f-189768a9563c&quot;
+    },
+    {
+      &quot;first&quot;: {
+        &quot;##RUN_CONFIGURATION##&quot;: &quot;C/C++ File.AlgoritmaProje.c&quot;
+      },
+      &quot;second&quot;: &quot;8b7580b6-043a-4061-a98f-189768a9563c&quot;
+    }
+  ],
+  &quot;modificationCount&quot;: 3
+}</component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="e82d59a0-c421-4503-ae71-65fc71c3cf6e" name="Changes" comment="" />
+      <created>1797849979777</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1797849979777</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
